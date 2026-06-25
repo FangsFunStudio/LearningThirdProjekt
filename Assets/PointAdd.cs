@@ -7,7 +7,7 @@ public class PointAdd : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        pointadd = GameObject.FindGameObjectWithTag("pointadd").GetComponent<LogicScript>();
+    
     }
 
     // Update is called once per frame

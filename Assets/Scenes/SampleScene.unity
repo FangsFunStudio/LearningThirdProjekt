@@ -1159,6 +1159,9 @@ MonoBehaviour:
   smallSpawnRate: 2
   asteroidBig: {fileID: 3672139936181715721, guid: 55be568ac8b62de4088908b06fdad3be, type: 3}
   asteroidSmall: {fileID: 3409066670396070830, guid: f5aa7baf6ef330c42b58f45615d6625b, type: 3}
+  difficultyTimer: 0
+  extraAsteroidsToSpawn: 0
+  maxAsteroids: 0
 --- !u!4 &1500976290
 Transform:
   m_ObjectHideFlags: 0
@@ -1208,8 +1211,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -0.0000076293945}
-  m_SizeDelta: {x: -902.16, y: -27.24}
+  m_AnchoredPosition: {x: 0, y: 198.905}
+  m_SizeDelta: {x: 96.13, y: 170.19}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1717695419
 MonoBehaviour:
@@ -1224,7 +1227,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.1509434, g: 0.1509434, b: 0.1509434, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1233,18 +1236,18 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 10102, guid: 0000000000000000e000000000000000, type: 0}
-    m_FontSize: 33
+    m_FontSize: 44
     m_FontStyle: 0
     m_BestFit: 0
-    m_MinSize: 2
+    m_MinSize: 1
     m_MaxSize: 44
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
-    m_HorizontalOverflow: 0
-    m_VerticalOverflow: 0
+    m_HorizontalOverflow: 1
+    m_VerticalOverflow: 1
     m_LineSpacing: 1
-  m_Text: Play Again
+  m_Text: ' Play Again'
 --- !u!222 &1717695420
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1289,8 +1292,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -299}
-  m_SizeDelta: {x: 453.2, y: 158.45}
+  m_AnchoredPosition: {x: 0, y: -215.64}
+  m_SizeDelta: {x: 453.2, y: 21.74}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1819496990
 MonoBehaviour:
@@ -1311,7 +1314,7 @@ MonoBehaviour:
     m_SelectOnDown: {fileID: 0}
     m_SelectOnLeft: {fileID: 0}
     m_SelectOnRight: {fileID: 0}
-  m_Transition: 0
+  m_Transition: 1
   m_Colors:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
@@ -1361,7 +1364,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1

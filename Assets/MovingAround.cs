@@ -9,7 +9,6 @@ public class MovingAround : MonoBehaviour
     void Start()
     {
 
-        logic = GameObject.FindGameObjectWithTag("logic").GetComponent<LogicScript>();
         shipIsAlive = true;
         if (shipRigidbody2D == null)
         {
@@ -30,28 +29,28 @@ public class MovingAround : MonoBehaviour
                 {
 
                     postion = Vector2.down;
-                    Debug.Log("down");
+                    
                 }
 
                 if (Input.GetKey(KeyCode.UpArrow))
                 {
 
                     postion = Vector2.up;
-                    Debug.Log("up");
+                    
                 }
 
                 if (Input.GetKey(KeyCode.RightArrow))
                 {
 
                     postion = Vector2.right;
-                    Debug.Log("right");
+                    
 
                 }
 
                 if (Input.GetKey(KeyCode.LeftArrow))
                 {
 
-                    postion = Vector2.left; Debug.Log("left");
+                    postion = Vector2.left; 
                 }
                 shipRigidbody2D.linearVelocity = postion * 10f;
 
